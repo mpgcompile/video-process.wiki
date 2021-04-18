@@ -2,7 +2,7 @@
 * AVFormat: 包括封装和解封装,MP4、FLV、KV、TS等文件格式,
             网络协议: MMS、HTTP、HTTPS、HLS(M3U8)、RTMP、RTP、TCP、UDP，包括本地的file协议
 * AVCodec: 编解码格式（编码、解码）
-* AVFilter: 音频、视频、字幕等滤镜处理框架
+* AVFilter: 音频、视频、字幕等滤镜处理框架 : 分为三种滤镜,音频、视频、多媒体滤镜
 * FFmpeg视频图像转换计算模块swscale
 * FFmpeg音频转换计算模块swresample
 
@@ -32,6 +32,8 @@ A MP4文件由许多个Box和FullBox组成。其中每个Box由Header和Data两�
 
 
 
+
+PTS:显示的时间戳。DTS:解码的时间戳
 
 * I帧（帧内编码帧）:去掉空间维度的冗余信息，解压成一张单独的画面
 * P帧（前向预测编码帧）: 去掉时间维度的冗余信息
