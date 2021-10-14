@@ -39,12 +39,14 @@ PTS:显示的时间戳。DTS:解码的时间戳
   为了减少文件大小节省大量空间，多使用B帧。其中I帧压缩率为7，P(20),B(50);
 
 五：OpenGL
-  1、SurfaceView和GLSurfaceView：
-    a: GLSurfaceView可以做到让Camera的数据和显示分离，能够在此基础上做一些美颜、滤镜等功能。
-  2、顶点着色器和片元着色器
-    a: VerTex Shader(顶点)用来绘制图形的形状
-    b: Fragment Shader(片元),绘制的图形的颜色和纹理
-    c: Program，用来绘制一个或多个的 shader
-  3、离屏渲染(FBO)
-    a: 帧缓冲对象，FBO可以让我们的渲染不渲染到屏幕上，可以渲染到离屏buffer
+*  1、SurfaceView和GLSurfaceView：
+     a: GLSurfaceView可以做到让Camera的数据和显示分离，能够在此基础上做一些美颜、滤镜等功能。
+*  2、顶点着色器和片元着色器
+     a: VerTex Shader(顶点)用来绘制图形的形状
+     b: Fragment Shader(片元),绘制的图形的颜色和纹理
+     c: Program，用来绘制一个或多个的 shader
+*  3、离屏渲染(FBO)
+     a: 帧缓冲对象，FBO可以让我们的渲染不渲染到屏幕上，可以渲染到离屏buffer
+*  4、YUV转换RGB
+   a: yuv通过对应的转换矩阵完成的转换.
 
