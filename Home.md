@@ -29,8 +29,6 @@ A MP4文件由许多个Box和FullBox组成。其中每个Box由Header和Data两�
 2、FFmpeg推多路流，早期的FFmpeg在转码之后输出直播流并不支持编码一次输出多路直播流，需要管道方式进行输出。
    新版的FFmpeg中已经支持tee文件封装及协议输出,可以使用tee多路流输出。
 
-
-
 PTS:显示的时间戳。DTS:解码的时间戳
 
 * I帧（帧内编码帧）:去掉空间维度的冗余信息，解压成一张单独的画面
@@ -39,3 +37,14 @@ PTS:显示的时间戳。DTS:解码的时间戳
 
   YUV:视频帧的裸数据,PCM音频的裸数据
   为了减少文件大小节省大量空间，多使用B帧。其中I帧压缩率为7，P(20),B(50);
+
+五：OpenGL
+  1、SurfaceView和GLSurfaceView：
+    a: GLSurfaceView可以做到让Camera的数据和显示分离，能够在此基础上做一些美颜、滤镜等功能。
+  2、顶点着色器和片元着色器
+    a: VerTex Shader(顶点)用来绘制图形的形状
+    b: Fragment Shader(片元),绘制的图形的颜色和纹理
+    c: Program，用来绘制一个或多个的 shader
+  3、离屏渲染(FBO)
+    a: 帧缓冲对象，FBO可以让我们的渲染不渲染到屏幕上，可以渲染到离屏buffer
+
