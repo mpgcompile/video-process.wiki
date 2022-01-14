@@ -60,3 +60,7 @@ PTS:显示的时间戳。DTS:解码的时间戳
      b: YUV 4:2:2
      c: YUV 4:2:0
 
+七: 音频格式
+
+*  1、无损格式，例如WAV，FLAC，APE，ALAC，WavPack(WV)
+*  2、有损格式，例如MP3，AAC，Ogg Vorbis，Opus
