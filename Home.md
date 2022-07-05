@@ -83,3 +83,7 @@ PTS:显示的时间戳。DTS:解码的时间戳
 *   3: OpenCV跨平台的计算器视觉库(主要操作的是图像)图像处理、计算器视觉以及模式识别。
 
 九: OpenGl实现人脸识别且贴纸
+九: 实现人脸检测
+*   1、常用算法: Dilb、OpenCV、OpenFace、MTCNN
+    2、OpenCV人脸检测原理
+       基于Haar特征的cascade分类器
