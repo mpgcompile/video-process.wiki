@@ -76,3 +76,10 @@ PTS:显示的时间戳。DTS:解码的时间戳
       b: 返回textureId
       C: CameraTexture中的id返回给Java层，实现Camera预览
 *  4、draw绘制
+
+九: OpenCV/OpenGL（Computer Vision和Computer Graphics；前者采集到的视觉图像获取信息；后者绘制视觉图像）
+*   1: OpenGL定义以一个跨编程语言跨平台的应用程序接口的规格。
+*   2: OpenCL类似于另外两个工业标准OpenGL和OpenAL(跨平台音效API),这两个标准用于三维图形和计算机音频。OpenCL扩充了GPU图形生成之外的能力。
+*   3: OpenCV跨平台的计算器视觉库(主要操作的是图像)图像处理、计算器视觉以及模式识别。
+
+九: OpenGl实现人脸识别且贴纸
