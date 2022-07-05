@@ -64,3 +64,15 @@ PTS:显示的时间戳。DTS:解码的时间戳
 
 *  1、无损格式，例如WAV，FLAC，APE，ALAC，WavPack(WV)
 *  2、有损格式，例如MP3，AAC，Ogg Vorbis，Opus
+
+八: 相机水印
+*  1、顶点着色器：
+      a: vCameraTexCoord = (mCameraMatrix * aCameraTexCoord).xy; 
+      b: vWatermarkTexCoord = (mWatermarkMatrix * aWatermarkTexCoord).xy;
+*  2、片元着色器：
+      a: fragColor = vec4(r, g, b, 1.0);(相机和水印两个纹理的叠加)
+*  3、OpenGl初始化:
+      a: 加载着色器
+      b: 返回textureId
+      C: CameraTexture中的id返回给Java层，实现Camera预览
+*  4、draw绘制
