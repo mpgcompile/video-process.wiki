@@ -82,8 +82,13 @@ PTS:显示的时间戳。DTS:解码的时间戳
 *   2: OpenCL类似于另外两个工业标准OpenGL和OpenAL(跨平台音效API),这两个标准用于三维图形和计算机音频。OpenCL扩充了GPU图形生成之外的能力。
 *   3: OpenCV跨平台的计算器视觉库(主要操作的是图像)图像处理、计算器视觉以及模式识别。
 
-九: OpenGl实现人脸识别且贴纸
-九: 实现人脸检测
+    OpenGl实现人脸识别且贴纸
+十: 实现人脸检测
 *   1、常用算法: Dilb、OpenCV、OpenFace、MTCNN
     2、OpenCV人脸检测原理
        基于Haar特征的cascade分类器
+*   3、官网下载源码包，so库和inlcude放入指定文件夹，配置cmake编译
+*   4、FaceTrack.cpp中seeta::FacialLandmark points[5]
+       0:左眼  1:右眼  2:鼻头  3:嘴巴左  4:嘴巴右
+*   5、指定人脸的宽高坐标位置
+*   6、根据人脸位置，把贴纸显示在指定位置
